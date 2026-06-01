@@ -1,0 +1,12 @@
+encoder:
+  embed_dims: [96, 192, 384, 768]
+  depths: [2, 2, 6, 2]
+  num_heads: [3, 6, 12, 24]
+
+tedm:
+  hidden_channels: 256
+  kernel_size: 3
+  iterations: 4
+
+psr:
+  uncertainty_refinement: true

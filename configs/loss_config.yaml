@@ -1,0 +1,7 @@
+loss_weights:
+  segmentation: 1.0
+  morphology: 0.2
+  topology: 0.3
+  connectivity: 0.2
+  smoothness: 0.1
+  uncertainty: 0.2

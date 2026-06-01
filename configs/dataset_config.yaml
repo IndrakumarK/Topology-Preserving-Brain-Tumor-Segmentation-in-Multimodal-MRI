@@ -1,0 +1,12 @@
+datasets:
+  brats2021: "/data/brats2021"
+  brats2023: "/data/brats2023"
+
+preprocessing:
+  normalization: zscore
+  resize: 224
+  modalities:
+    - T1
+    - T1ce
+    - T2
+    - FLAIR
