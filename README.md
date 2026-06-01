@@ -96,9 +96,6 @@ BraTS 2023 is a large-scale multi-institutional benchmark for brain tumor segmen
 **Dataset Access:**
 https://www.synapse.org/Synapse:syn51156910/wiki/622351
 
-**Official BraTS Website:**
-https://braintumorsegmentation.org/
-
 **CBICA BraTS Portal:**
 https://www.med.upenn.edu/cbica/brats/
 
