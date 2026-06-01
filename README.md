@@ -29,20 +29,20 @@ The term *morphogenesis* in this framework refers to progressive latent structur
 
 ```text
 Input MRI
-     ¦
-     ?
+     Â¦
+     v
 Anatomical State Encoder (ASE)
-     ¦
-     ?
+     Â¦
+     v
 Tumor Evolution Dynamics Module (TEDM)
-     ¦
-     ?
+     Â¦
+     v
 Topology-Constrained Structural Field (TCSF)
-     ¦
-     ?
+     Â¦
+     v
 Probabilistic Stability Refinement (PSR)
-     ¦
-     ?
+     Â¦
+     v
 Final Segmentation
 ```
 
@@ -91,13 +91,16 @@ U. Baid et al., *The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmen
 
 ### 2. BraTS 2023
 
-BraTS 2023 substantially expands the benchmark with larger multi-institutional collections and enhanced segmentation challenges for robust brain tumor analysis.
+BraTS 2023 is a large-scale multi-institutional benchmark for brain tumor segmentation and analysis, providing multimodal MRI scans with expert annotations for robust tumor delineation research.
 
-Dataset Link:
-https://www.synapse.org/brats2023
+**Dataset Access:**
+https://www.synapse.org/Synapse:syn51156910/wiki/622351
 
-Official BraTS Website:
+**Official BraTS Website:**
 https://braintumorsegmentation.org/
+
+**CBICA BraTS Portal:**
+https://www.med.upenn.edu/cbica/brats/
 
 Reference:
 BraTS 2023 Challenge Dataset and Benchmark.
@@ -160,7 +163,7 @@ All MRI volumes were preprocessed using normalization, resizing, intensity stand
 
 ```text
 datasets/
-¦
+Â¦
 +-- BraTS2021/
 +-- BraTS2023/
 +-- UCSF_PDGM/
@@ -172,9 +175,9 @@ Example:
 
 ```text
 datasets/
-¦
+Â¦
 +-- BraTS2021/
-    ¦
+    Â¦
     +-- images/
     +-- masks/
     +-- metadata/
@@ -185,7 +188,7 @@ datasets/
 
 ```text
 NTMN/
-¦
+Â¦
 +-- configs/
 +-- datasets/
 +-- evaluation/
@@ -193,7 +196,7 @@ NTMN/
 +-- models/
 +-- training/
 +-- utils/
-¦
+Â¦
 +-- train.py
 +-- inference.py
 +-- requirements.txt
